@@ -6,16 +6,17 @@ A aplicação foi desenvolvida com foco na construção de interfaces dinâmicas
 
 ## 📸 Demonstração
 
+### Login
+<img width="439" height="507" alt="image" src="https://github.com/user-attachments/assets/e4adf9c8-95d7-48e2-8d12-892012a2696c" />
+
 ### Página inicial
+<img width="1180" height="914" alt="image" src="https://github.com/user-attachments/assets/6b85d4be-ef1e-4213-9b35-b268b07a9dfa" />
 
+### Sessões
+<img width="1181" height="473" alt="image" src="https://github.com/user-attachments/assets/29d013ab-dd7b-499b-9abd-fe3624df8735" />
 
-### Listagem e filtros de filmes
-
-
-### Autenticação
-
-
-### Sessões e reservas
+### Reservas
+<img width="1129" height="678" alt="image" src="https://github.com/user-attachments/assets/88446c75-6a65-4222-915a-99af74e4eba4" />
 
 
 ## 🚀 Funcionalidades
